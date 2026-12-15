@@ -1,0 +1,11 @@
+---
+title: "Quarto-include-pdf Example"
+filters:
+  - quarto-include-pdf
+---
+
+## Heading
+
+This filter adds formatting to heading text.
+
+
