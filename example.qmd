@@ -6,4 +6,4 @@ filters:
 
 # Example
 
-![雪だるま](example.pdf){dpi="600"}
+![雪だるま](example.tex){dpi="600", engine="retex"}
