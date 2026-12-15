@@ -4,8 +4,6 @@ filters:
   - quarto-include-pdf
 ---
 
-## Heading
+# Example
 
-This filter adds formatting to heading text.
-
-
+![雪だるま](example.pdf){dpi="600"}
